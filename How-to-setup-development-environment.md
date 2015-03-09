@@ -8,7 +8,8 @@ git clone git@github.com:Rahix/DummyProject.git DummyProject
 mkdir DummyVagrant
 cd DummyVagrant
 ```
-Then add two files into this repo:   
+Then add two files into this repo:
+ 
 1. [Vagrantfile](https://gist.githubusercontent.com/Rahix/f649f62602a386f795e9/raw/e6cd53647cc11046722aa53f61cdee3404943991/Vagrantfile)
 2. [bootstrap.sh](https://gist.githubusercontent.com/Rahix/57d26e93230446dc41ed/raw/dfb8544f9e3c45d8b9d252a4853d8b3ca1cd556b/bootstrap.sh)
 
