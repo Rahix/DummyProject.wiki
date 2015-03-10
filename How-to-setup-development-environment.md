@@ -17,7 +17,7 @@ Then add two files into this repo:
 
 ## 3.1 Rules ##
 
-### 3.1.1 Nobody pushed onto master or development branch ###
+### 3.1.1 Nobody pushes onto master or development branch ###
 Thats obvious ...
 
 ### 3.1.2 How to contribute ###
