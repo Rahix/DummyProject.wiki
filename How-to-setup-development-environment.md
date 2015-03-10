@@ -22,7 +22,7 @@ Thats obvious ...
 
 ### 3.1.2 How to contribute ###
 To do some awesome work, create an issue that describes what you want to do and that is set to you.
-Then you have to make a branch:
+Then you have to make a branch:  
 Name | Purpose | Branched from
 --- | --- | ---
 feature-foobar | Adds a new feature | development
